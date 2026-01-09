@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "hiking",
+      "name": "Hiking Trips",
+      "description": "Explore the beautiful peaks and valleys of the UK."
+    },
+    {
+      "id": "cycling",
+      "name": "Cycling Tours",
+      "description": "Pedal through scenic routes and coastal paths."
+    },
+    {
+      "id": "nature",
+      "name": "Nature Walks",
+      "description": "Quiet, guided walks through ancient woodlands."
+    }
+  ],
+  "tours": [
+    {
+      "id": 1,
+      "category": "hiking",
+      "name": "Peak District Challenge",
+      "description": "A full day hike through the heart of the Peak District.",
+      "slots": 12,
+      "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=400"
+    },
+    {
+      "id": 2,
+      "category": "cycling",
+      "name": "Cotswolds Path",
+      "description": "A relaxing cycle through honey-colored stone villages.",
+      "slots": 8,
+      "image": "https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=400"
+    },
+    {
+      "id": 3,
+      "category": "nature",
+      "name": "New Forest Explorer",
+      "description": "A guided walk through ancient oak forests.",
+      "slots": 15,
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400"
+    }
+  ]
+}
